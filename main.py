@@ -1,5 +1,3 @@
-
-
 units = int(input("Enter how many units of electricity consumed: "))
 
 if units<=50:
